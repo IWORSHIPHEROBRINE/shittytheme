@@ -1,0 +1,193 @@
+{
+  "theme_api": 1,
+  "id": "local.ripcord-dark",
+  "name": "Ripcord Dark",
+  "version": "1.0.0",
+  "description": "A flat, dense, charcoal chat in the manner of Ripcord's dark skin: a collapsible server tree, pale steel-blue selection, square-ish corners and small avatars.",
+  "authors": ["TacoPapi"],
+
+  "shape": {
+    "button": { "radius": 2 },
+    "field": { "radius": 2 },
+    "composer": { "radius": 0, "border": 1, "border_colour": "#4a4b50" },
+    "card": { "radius": 3, "shadow": "none" },
+    "card-button": { "radius": 2 },
+    "menu": { "radius": 2, "border": 1, "border_colour": "#4a4b50", "shadow": { "blur": 10, "x": 0, "y": 2, "colour": "#00000066" } },
+    "dialog": { "radius": 3, "border": 1, "border_colour": "#4a4b50" },
+    "tooltip": { "radius": 2, "border": 1, "border_colour": "#4a4b50", "shadow": "none" },
+    "chip": { "radius": 8, "border": 1, "border_colour": "#4a4b50" },
+    "toggle": { "radius": 999 },
+    "avatar": { "radius": 8 },
+    "actions": { "radius": 2, "shadow": "none" },
+    "row": { "radius": 0, "inset": [0, 0] },
+    "message": { "radius": 0 },
+    "header": { "border": 1, "ground": "#3c3d40" },
+    "embed": { "radius": 0, "border": 0 },
+    "code": { "radius": 2, "border": 1, "border_colour": "#4a4b50" },
+    "tile": { "radius": 2, "shadow": "none" },
+    "call": { "radius": 3, "border": 1, "border_colour": "#4a4b50", "shadow": "none" },
+    "stream": { "radius": 2, "shadow": "none" },
+    "toast": { "radius": 3 },
+    "picker": { "radius": 3, "border": 1, "border_colour": "#4a4b50" },
+    "popout": { "radius": 3, "border": 1, "border_colour": "#4a4b50" },
+    "scrollbar": { "radius": 0, "width": 8, "hover_width": 10 },
+    "radii": { "small": 2, "medium": 3, "large": 4 },
+    "shadows": "none",
+    "outline_width": 1
+  },
+
+  "type": {
+    "body": { "size": 14, "weight": 400 },
+    "names": { "weight": 700 },
+    "headings": { "weight": 700, "letter_spacing": 0 },
+    "labels": { "letter_spacing": 0 },
+    "small": { "size": 12 },
+    "time": { "size": 12, "weight": 400 }
+  },
+
+  "spacing": {
+    "density": "compact",
+    "message_gap": 1,
+    "message_group_gap": 7,
+    "avatar_size": 32,
+    "chat_padding": 8,
+    "channel_row_height": 24,
+    "member_row_height": 32,
+    "sidebar_width": 200,
+    "members_width": 200
+  },
+
+  "motion": {
+    "quick": 60,
+    "popup": 60,
+    "curve": "ease-out",
+    "hover": "none",
+    "press": "none",
+    "open": "zoom",
+    "close": "none"
+  },
+
+  "layout": {
+    "rail": "tree",
+    "members": "hidden",
+    "composer": "bottom",
+    "messages": "flat",
+    "chat_avatars": true,
+    "tree": { "expand": "many", "root": "", "dms": "Direct Messages" },
+    "channel_rows": {
+      "height": 24,
+      "gap": 0,
+      "inset": 14,
+      "ink": { "read": "#c9c9cb", "unread": "#f0f0f1", "selected": "#1f2227" },
+      "meta": {
+        "unread": "badge",
+        "badge": { "ground": "#d0d1d4", "ink": "#1f2227", "radius": 8 }
+      },
+      "headers": {
+        "case": "as-is",
+        "weight": 700,
+        "height": 24,
+        "inset": 10,
+        "colour": "#f0f0f1"
+      }
+    },
+    "member_rows": { "height": 32, "status": "dot" }
+  },
+
+  "chrome": {
+    "folders": { "open": "▾", "closed": "▸", "suffix": "" },
+    "tree": {
+      "lists": [],
+      "colour": "#6f7075",
+      "counts": { "mentions": "{n}", "unread": "", "colour": "text" }
+    },
+    "labels": { "members_group": "{role} — {n}" }
+  },
+
+  "content": {
+    "avatars": { "shape": { "rounded": 8 }, "decorations": "hide" },
+    "names": { "colours": "keep", "styles": "theme", "nameplates": "hide" },
+    "profiles": { "themes": "theme", "effects": "hide" },
+    "embeds": "theme",
+    "activity": "theme"
+  },
+
+  "variants": {
+    "dark": {
+      "base": "yap",
+      "colours": {
+        "rail": "#29292b",
+        "sidebar": "#29292b",
+        "panel": "#3c3d40",
+        "chat": "#2e2f31",
+        "members": "#29292b",
+        "stage": "#2e2f31",
+        "raised": "#3c3d40",
+        "field": "#232426",
+        "sunken": "#232325",
+        "hover": "#3a3b3e",
+        "active": "#4a4b50",
+        "row-hover": "#343538",
+        "line": "#343538",
+        "edge": "#1f2022",
+        "outline": "#343538",
+        "outline-chat": "#404145",
+        "outline-field": "#4a4b50",
+
+        "text": "#dcdcde",
+        "secondary": "#c4c5c9",
+        "muted": "#abacb1",
+        "faint": "#66676c",
+
+        "accent": "#bfc7d5",
+        "accent-hover": "#d3dae6",
+        "on-accent": "#1f2227",
+        "accent-soft": "#bfc7d526",
+        "accent-text": "#c9d1df",
+        "link": "#b9cdea",
+        "mention-chip": "#c9d1df",
+
+        "live": "#6cc788",
+        "loud": "#e8a24a",
+
+        "button-default": "#4a4b50",
+        "button-default-hover": "#57585e",
+        "overlay": "#ffffff",
+        "shimmer": "#ffffff10",
+        "reply-spine": "#57585e",
+        "tooltip": "#1f2022",
+        "on-tooltip": "#dcdcde",
+        "avatar": "#4a4b50",
+
+        "selection": "#bfc7d559",
+        "focus-ring": "#bfc7d5",
+        "scrollbar": "#4a4b50",
+        "scrollbar-track": "#36373a",
+        "scrim": "#000000a8",
+        "menu": "#3c3d40",
+        "menu-line": "#4a4b50",
+        "composer": "#2b2c2e",
+        "composer-focus": "#bfc7d5",
+        "placeholder": "#77787d",
+        "mentioned": "#e8a24a1f",
+        "mentioned-hover": "#e8a24a2e",
+
+        "row-selected": "#bfc7d5",
+        "row-selected-text": "#1f2227",
+        "pill": "#bfc7d5",
+        "toggle-off": "#4a4b50",
+        "knob-off": "#abacb1",
+        "code": "#232325",
+        "embed": "#29292b",
+        "actions": "#3c3d40",
+        "actions-hover": "#4a4b50",
+        "account": "#3c3d40",
+        "app-badge": "#d0d1d4",
+
+        "card-button": "#00000080",
+        "card-button-hover": "#000000b3",
+        "card-button-icon": "#ffffff"
+      }
+    }
+  }
+}
